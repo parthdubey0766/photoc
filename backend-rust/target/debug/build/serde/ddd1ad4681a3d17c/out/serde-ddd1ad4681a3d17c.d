@@ -1,0 +1,14 @@
+/home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/ddd1ad4681a3d17c/out/serde-ddd1ad4681a3d17c.d: /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/9a79bb82f848f9d7/out/private.rs
+
+/home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/ddd1ad4681a3d17c/out/libserde-ddd1ad4681a3d17c.rlib: /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/9a79bb82f848f9d7/out/private.rs
+
+/home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/ddd1ad4681a3d17c/out/libserde-ddd1ad4681a3d17c.rmeta: /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/9a79bb82f848f9d7/out/private.rs
+
+/home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/parth/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/9a79bb82f848f9d7/out/private.rs:
+
+# env-dep:OUT_DIR=/home/parth/Random/Hermes/photoc/backend-rust/target/debug/build/serde/9a79bb82f848f9d7/out
